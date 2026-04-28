@@ -2,6 +2,10 @@
 
 A data science project that estimates price elasticity for ~250 consumer-packaged-goods (CPG) SKUs across a retail network, and translates those estimates into actionable pricing guidance.
 
+**View notebooks (GitHub can't render them inline — use these links):**
+- [01 — Exploratory Data Analysis](https://nbviewer.org/github/Jayati1290/InsiteAI_JC/blob/main/notebooks/01_eda.ipynb)
+- [02 — Elasticity Modeling & Pricing Guidance](https://nbviewer.org/github/Jayati1290/InsiteAI_JC/blob/main/notebooks/02_elasticity.ipynb)
+
 ---
 
 ## What this project does
