@@ -2,43 +2,19 @@
 __pycache__/
 *.py[cod]
 *.pyo
-.Python
-*.egg-info/
-dist/
-build/
 
-# Jupyter
+# Jupyter checkpoints
 .ipynb_checkpoints/
-*.ipynb_checkpoints
-
-# Conda / virtual environments
-.env
-.venv
-env/
-venv/
-
-# Data files — keep structure but not raw data (can be large / sensitive)
-data/*.csv
-
-# Large output PNGs and CSVs (reproducible by running notebooks)
-# Comment these out if you want outputs tracked in git
-# outputs/*.png
-# outputs/*.csv
 
 # macOS
 .DS_Store
-.AppleDouble
 
-# IDE
-.vscode/
-.idea/
+# Word lock files
+~$*.docx
 
-# Zip archives
+# Large zip archives
 *.zip
 
-# Word / PowerPoint (binary, large — track separately if needed)
-# *.docx
-# *.pptx
-
-# Compiled Python cache
-src/__pycache__/
+# Unrelated files
+IMG_3849.pdf
+Untitled-1.ipynb
