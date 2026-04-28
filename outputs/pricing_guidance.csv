@@ -1,0 +1,251 @@
+sku_id,brand,category,elasticity,confidence,pricing_action,is_strategic,plausibility
+SKU0119,RetailMax Silver,Condiments,-4.820107968709971,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0210,QuickBite,Frozen,-3.8389797038740126,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0164,RetailMax Silver,Frozen,-3.5729316068040267,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0035,NatureFirst,Snacks,-3.5313828571321584,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0237,FreshCo,Dairy,-3.5132166596718526,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0083,QuickBite,Condiments,-3.4441579947801295,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0232,FreshCo,Beverages,-3.386086708400598,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0165,QuickBite,Dairy,-3.334441817512644,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0175,NatureFirst,Beverages,-3.3082006223561997,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0146,RetailMax Silver,Dairy,-3.1941287657088617,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0223,FreshCo,Dairy,-3.166453360860342,HIGH,AVOID PRICE INCREASE — highly elastic,1,OK
+SKU0017,RetailMax Silver,Beverages,-3.158661575995562,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0186,NatureFirst,Condiments,-3.101340209783478,MEDIUM,AVOID PRICE INCREASE — highly elastic,1,OK
+SKU0144,NatureFirst,Snacks,-2.978601970186819,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0043,QuickBite,Dairy,-2.965203683799906,MEDIUM,AVOID PRICE INCREASE — highly elastic,1,OK
+SKU0248,RetailMax Gold,Beverages,-2.95285500426201,HIGH,AVOID PRICE INCREASE — highly elastic,1,OK
+SKU0147,NatureFirst,Beverages,-2.8995309696387803,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0113,RetailMax Gold,Dairy,-2.867084295132167,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0026,RetailMax Gold,Frozen,-2.818318104429322,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0005,FreshCo,Beverages,-2.795274535751215,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0048,RetailMax Silver,Frozen,-2.782017277357845,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0161,NatureFirst,Snacks,-2.7810107876030887,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0054,FreshCo,Snacks,-2.6797716588044764,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0203,RetailMax Silver,Dairy,-2.6732833067572748,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0142,FreshCo,Condiments,-2.6507086972632012,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0056,RetailMax Silver,Frozen,-2.6394912137600834,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0002,FreshCo,Beverages,-2.636300951118144,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0228,QuickBite,Beverages,-2.6307019192550385,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0003,RetailMax Gold,Condiments,-2.5490315764005187,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0050,NatureFirst,Snacks,-2.533827727141252,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0194,RetailMax Gold,Dairy,-2.474858885784026,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0007,RetailMax Silver,Beverages,-2.474129163545607,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0094,NatureFirst,Beverages,-2.458784331073279,MEDIUM,AVOID PRICE INCREASE — highly elastic,1,OK
+SKU0009,RetailMax Gold,Frozen,-2.40448876544379,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0072,QuickBite,Dairy,-2.4021848533494827,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0244,RetailMax Gold,Beverages,-2.3922608881425256,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0058,NatureFirst,Frozen,-2.3913383723963038,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0139,FreshCo,Beverages,-2.3776269244685584,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0100,RetailMax Silver,Beverages,-2.3743019255800335,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0196,NatureFirst,Dairy,-2.3356877593325414,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0214,QuickBite,Frozen,-2.2997772800676195,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0133,QuickBite,Beverages,-2.269937385882569,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0129,NatureFirst,Snacks,-2.2557428899263403,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0198,RetailMax Gold,Snacks,-2.235037244654011,MEDIUM,AVOID PRICE INCREASE — highly elastic,1,OK
+SKU0098,RetailMax Gold,Snacks,-2.181567798716479,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0241,RetailMax Silver,Snacks,-2.155831995598202,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0163,NatureFirst,Beverages,-2.1550497416677934,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0074,FreshCo,Beverages,-2.149309121061592,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0085,NatureFirst,Condiments,-2.1120091738201703,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0076,RetailMax Gold,Beverages,-2.10871995314296,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0128,RetailMax Gold,Beverages,-2.108612732301613,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0107,RetailMax Gold,Condiments,-2.083429770233101,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0093,RetailMax Silver,Dairy,-2.080045488278852,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0183,RetailMax Gold,Condiments,-2.0630436984393006,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0202,QuickBite,Beverages,-2.0473439815468524,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0187,RetailMax Silver,Frozen,-2.035433893699461,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0247,RetailMax Silver,Beverages,-2.0236300499025064,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0038,QuickBite,Condiments,-2.013379108964735,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0101,RetailMax Gold,Frozen,-2.009904830876779,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0220,RetailMax Gold,Frozen,-1.979364084337164,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0167,NatureFirst,Dairy,-1.955727336643427,MEDIUM,AVOID PRICE INCREASE — highly elastic,1,OK
+SKU0090,FreshCo,Dairy,-1.9425594539348428,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0096,NatureFirst,Dairy,-1.8792054414329724,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0131,RetailMax Gold,Condiments,-1.8780320346361488,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0192,RetailMax Silver,Beverages,-1.8576274487058195,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0240,RetailMax Silver,Beverages,-1.8485165471139888,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0095,FreshCo,Beverages,-1.8428283572633744,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0030,NatureFirst,Condiments,-1.836107502151003,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0020,QuickBite,Dairy,-1.82115986002569,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0137,FreshCo,Beverages,-1.7936925720084835,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0102,FreshCo,Dairy,-1.781526489090174,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0245,RetailMax Silver,Beverages,-1.763771223455366,HIGH,AVOID PRICE INCREASE — highly elastic,1,OK
+SKU0158,RetailMax Silver,Snacks,-1.7604637761989883,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0103,RetailMax Gold,Dairy,-1.758041042870557,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0176,RetailMax Silver,Condiments,-1.7306403227526286,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0064,NatureFirst,Snacks,-1.7134792939393753,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0106,NatureFirst,Condiments,-1.7001645223825472,MEDIUM,AVOID PRICE INCREASE — highly elastic,1,OK
+SKU0032,NatureFirst,Condiments,-1.6802187574248713,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0145,RetailMax Gold,Dairy,-1.6717206363486623,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0060,NatureFirst,Frozen,-1.6699282422628108,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0211,RetailMax Gold,Snacks,-1.6678577821181324,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0199,FreshCo,Dairy,-1.6592840401899125,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0174,RetailMax Silver,Dairy,-1.6539599208143407,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0132,FreshCo,Snacks,-1.6444242344183646,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0070,RetailMax Gold,Snacks,-1.6444096534401327,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0150,RetailMax Silver,Frozen,-1.6086062044154552,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0115,RetailMax Silver,Dairy,-1.5993167595310416,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0138,RetailMax Silver,Snacks,-1.5946505860902203,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0104,RetailMax Gold,Dairy,-1.5938432073491988,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0122,FreshCo,Snacks,-1.5875540144412703,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0084,QuickBite,Condiments,-1.5842282483895656,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0121,QuickBite,Dairy,-1.5679195472678176,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0246,RetailMax Silver,Frozen,-1.5568925327291554,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0169,NatureFirst,Frozen,-1.5528295532078769,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0108,FreshCo,Beverages,-1.544409341747959,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0042,QuickBite,Condiments,-1.5374179382150759,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0181,QuickBite,Condiments,-1.5349063157144676,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0073,FreshCo,Dairy,-1.5335469907527266,MEDIUM,AVOID PRICE INCREASE — highly elastic,1,OK
+SKU0191,NatureFirst,Beverages,-1.532363683253405,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0069,QuickBite,Condiments,-1.5178725706946012,HIGH,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0120,RetailMax Gold,Dairy,-1.516033165543442,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0166,QuickBite,Dairy,-1.5102481130182426,MEDIUM,AVOID PRICE INCREASE — highly elastic,0,OK
+SKU0160,RetailMax Gold,Beverages,-1.48520014989734,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0153,FreshCo,Beverages,-1.4616192493948263,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0022,RetailMax Gold,Dairy,-1.4427221027062684,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0061,RetailMax Gold,Dairy,-1.4135171621110048,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0089,FreshCo,Frozen,-1.412813150490142,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0239,QuickBite,Frozen,-1.4111557637476109,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0195,NatureFirst,Frozen,-1.4080789795181508,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0236,RetailMax Gold,Beverages,-1.4035594975976518,HIGH,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0110,RetailMax Silver,Condiments,-1.3992344368138077,HIGH,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0234,RetailMax Silver,Snacks,-1.3880526091070258,HIGH,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0243,FreshCo,Frozen,-1.3783237397728803,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0148,FreshCo,Beverages,-1.3735893034139535,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0182,RetailMax Silver,Snacks,-1.3644166566692384,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0230,RetailMax Gold,Dairy,-1.3517840859510981,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0221,RetailMax Gold,Dairy,-1.344719468786032,HIGH,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0078,QuickBite,Dairy,-1.3404247036409351,HIGH,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0218,RetailMax Silver,Condiments,-1.3220739297096429,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0079,RetailMax Silver,Snacks,-1.2639956321854,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0209,RetailMax Silver,Snacks,-1.2453260166717584,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0116,NatureFirst,Condiments,-1.2325155711651297,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0052,RetailMax Silver,Frozen,-1.2123349694141596,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0045,NatureFirst,Condiments,-1.2008966629594868,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0044,RetailMax Gold,Snacks,-1.1798597217118956,HIGH,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0011,RetailMax Silver,Beverages,-1.1723735727004594,HIGH,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0216,FreshCo,Snacks,-1.1677198816589356,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0008,QuickBite,Snacks,-1.1647407484837256,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0086,QuickBite,Dairy,-1.1584269395180433,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0013,QuickBite,Beverages,-1.1555748406551338,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0001,RetailMax Silver,Dairy,-1.1395065604663437,HIGH,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0189,RetailMax Gold,Beverages,-1.124959623378759,MEDIUM,PROMOTE SELECTIVELY — elastic,1,OK
+SKU0105,RetailMax Gold,Dairy,-1.1207245971257995,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0204,RetailMax Gold,Frozen,-1.1068250811276166,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0222,NatureFirst,Condiments,-1.0748207417320221,HIGH,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0051,RetailMax Silver,Beverages,-1.0665391459526958,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0097,NatureFirst,Snacks,-1.0551425955209799,MEDIUM,PROMOTE SELECTIVELY — elastic,0,OK
+SKU0149,FreshCo,Snacks,-1.0455920296563745,MEDIUM,PROMOTE SELECTIVELY — elastic,1,OK
+SKU0109,NatureFirst,Frozen,-0.992745295956428,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0075,RetailMax Silver,Condiments,-0.9890243778333555,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0224,NatureFirst,Snacks,-0.9843140690427613,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0111,RetailMax Gold,Snacks,-0.954082697032187,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0117,RetailMax Gold,Snacks,-0.9494066628854232,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0134,NatureFirst,Dairy,-0.9446338578620077,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0037,QuickBite,Frozen,-0.9394426265454546,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0140,NatureFirst,Dairy,-0.9369374851559062,HIGH,MONITOR — moderate sensitivity,1,OK
+SKU0080,QuickBite,Condiments,-0.9360910148627141,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0127,RetailMax Gold,Beverages,-0.932424143936288,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0049,RetailMax Silver,Snacks,-0.9308853254745881,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0200,RetailMax Silver,Condiments,-0.9282492117581977,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0207,FreshCo,Dairy,-0.9276200207507567,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0226,RetailMax Gold,Beverages,-0.9147180369648893,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0177,RetailMax Silver,Beverages,-0.8987373743462049,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0155,RetailMax Silver,Beverages,-0.898070746818821,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0112,NatureFirst,Frozen,-0.893056189250904,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0041,RetailMax Silver,Snacks,-0.8826664763830667,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0039,RetailMax Silver,Frozen,-0.8698112238811316,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0082,RetailMax Silver,Beverages,-0.8678765658569589,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0018,RetailMax Gold,Condiments,-0.8603252351958237,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0012,FreshCo,Beverages,-0.8336233227113922,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0162,RetailMax Silver,Dairy,-0.8327504189070357,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0071,RetailMax Gold,Frozen,-0.8305902868769341,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0014,NatureFirst,Frozen,-0.8176278396083834,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0087,RetailMax Silver,Frozen,-0.8067887933834512,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0028,NatureFirst,Frozen,-0.8008923325982054,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0125,QuickBite,Beverages,-0.7779950692150526,HIGH,MONITOR — moderate sensitivity,1,OK
+SKU0205,RetailMax Silver,Frozen,-0.7722189912844276,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0021,RetailMax Gold,Frozen,-0.7657505408804295,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0219,NatureFirst,Condiments,-0.7575841549712594,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0136,FreshCo,Frozen,-0.7513610797839563,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0040,RetailMax Silver,Beverages,-0.7504903354938287,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0185,RetailMax Gold,Dairy,-0.7416192176396087,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0055,RetailMax Gold,Frozen,-0.7384277754660291,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0188,RetailMax Silver,Condiments,-0.7266744507862279,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0047,NatureFirst,Dairy,-0.7187798886417441,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0249,FreshCo,Beverages,-0.6977441498604691,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0184,FreshCo,Snacks,-0.6817147266811354,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0124,RetailMax Silver,Condiments,-0.6809007859756033,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0197,NatureFirst,Beverages,-0.6522803332178695,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0066,RetailMax Silver,Beverages,-0.6504074010641954,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0227,NatureFirst,Condiments,-0.649605932110308,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0233,QuickBite,Condiments,-0.5905718451012847,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0171,RetailMax Silver,Frozen,-0.5715533710503304,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0063,QuickBite,Beverages,-0.5539857355901363,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0062,RetailMax Gold,Condiments,-0.5377381769924632,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0031,NatureFirst,Dairy,-0.5318734452145668,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0215,QuickBite,Dairy,-0.529737747025247,MEDIUM,MONITOR — moderate sensitivity,1,OK
+SKU0065,QuickBite,Frozen,-0.513988519164583,HIGH,MONITOR — moderate sensitivity,0,OK
+SKU0029,QuickBite,Frozen,-0.5135561636490165,MEDIUM,MONITOR — moderate sensitivity,0,OK
+SKU0091,QuickBite,Snacks,-0.48268745424169207,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0235,RetailMax Silver,Dairy,-0.46265018098532806,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0034,RetailMax Silver,Dairy,-0.45834283014678867,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0077,FreshCo,Condiments,-0.4490836233941413,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0229,RetailMax Silver,Condiments,-0.4352051607343927,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0141,QuickBite,Snacks,-0.43507067299665336,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0190,FreshCo,Beverages,-0.4308601964194615,HIGH,HOLD/RAISE — inelastic; margin headroom,1,OK
+SKU0170,QuickBite,Snacks,-0.40134668903556425,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0053,QuickBite,Snacks,-0.39467089101767483,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0067,FreshCo,Condiments,-0.3780942290397907,HIGH,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0152,NatureFirst,Snacks,-0.36099610248246405,HIGH,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0015,RetailMax Silver,Dairy,-0.3176315363035742,HIGH,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0193,QuickBite,Frozen,-0.2061346310977351,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0016,RetailMax Gold,Condiments,-0.18962797551661592,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0099,QuickBite,Frozen,-0.18689365827721982,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0173,NatureFirst,Frozen,-0.16682936637701137,MEDIUM,HOLD/RAISE — inelastic; margin headroom,0,OK
+SKU0179,NatureFirst,Frozen,-0.09404026642878366,LOW,LOW CONFIDENCE — directional only,0,OK
+SKU0180,NatureFirst,Condiments,-0.047031479140396903,LOW,REVIEW — implausible estimate,0,FLAG: near-zero
+SKU0023,NatureFirst,Condiments,-0.036006902279014624,LOW,REVIEW — implausible estimate,0,FLAG: near-zero
+SKU0010,RetailMax Gold,Snacks,-0.027650995266477296,LOW,REVIEW — implausible estimate,0,FLAG: near-zero
+SKU0208,FreshCo,Snacks,-0.0028900776650381196,LOW,REVIEW — implausible estimate,0,FLAG: near-zero
+SKU0250,RetailMax Silver,Beverages,0.0019787087468950554,LOW,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0213,NatureFirst,Dairy,0.0617634097496768,LOW,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0019,RetailMax Gold,Snacks,0.12476570930049921,LOW,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0201,QuickBite,Condiments,0.16244866867770927,LOW,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0154,FreshCo,Condiments,0.17045195279609077,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0024,RetailMax Silver,Beverages,0.1798931109518545,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0151,RetailMax Silver,Beverages,0.2021678582995532,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0156,RetailMax Gold,Condiments,0.2266548602464507,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0168,RetailMax Gold,Snacks,0.2366372672119135,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0088,FreshCo,Beverages,0.2756696956303027,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0178,QuickBite,Dairy,0.27796376739616924,MEDIUM,REVIEW — implausible estimate,1,FLAG: positive elasticity
+SKU0046,RetailMax Gold,Condiments,0.29714013459462224,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0242,RetailMax Silver,Snacks,0.3488927794677158,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0126,NatureFirst,Dairy,0.3527832510022084,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0172,RetailMax Silver,Condiments,0.36042674683279885,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0118,RetailMax Gold,Snacks,0.4035918916023976,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0059,RetailMax Silver,Condiments,0.4367615245176366,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0217,NatureFirst,Frozen,0.4535202582804493,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0092,RetailMax Gold,Dairy,0.4786047468698967,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0036,RetailMax Gold,Frozen,0.5041306048816537,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0123,FreshCo,Beverages,0.525155157230216,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0006,FreshCo,Beverages,0.5394832876647028,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0212,QuickBite,Beverages,0.5800056391957613,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0238,RetailMax Gold,Beverages,0.6073582595023604,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0159,RetailMax Gold,Beverages,0.636305678908454,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0068,NatureFirst,Dairy,0.7882284365559526,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0004,NatureFirst,Beverages,0.7944216668694196,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0027,RetailMax Silver,Snacks,0.799204367358301,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0025,NatureFirst,Snacks,0.857761271709844,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0057,FreshCo,Frozen,0.9242294424941172,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0143,RetailMax Gold,Snacks,0.9462738387988581,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0130,NatureFirst,Condiments,0.9473358916548315,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0135,FreshCo,Beverages,0.9518027751164153,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0081,FreshCo,Snacks,1.0357999759100862,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0231,RetailMax Gold,Dairy,1.1930179062491892,MEDIUM,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0225,QuickBite,Condiments,1.236563033290741,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0206,FreshCo,Snacks,1.3799910905424282,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0157,QuickBite,Beverages,1.7708636331046164,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0033,RetailMax Silver,Snacks,1.851133845671507,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity
+SKU0114,FreshCo,Condiments,2.7796763575331305,HIGH,REVIEW — implausible estimate,0,FLAG: positive elasticity

@@ -1,0 +1,207 @@
+sku_id,category,elasticity,benchmark_range,benchmark_flag
+SKU0001,Dairy,-1.14,"(-0.7, -0.2)",above benchmark range
+SKU0002,Beverages,-2.636,"(-1.5, -0.5)",above benchmark range
+SKU0003,Condiments,-2.549,None,No benchmark
+SKU0005,Beverages,-2.795,"(-1.5, -0.5)",above benchmark range
+SKU0007,Beverages,-2.474,"(-1.5, -0.5)",above benchmark range
+SKU0008,Snacks,-1.165,"(-1.5, -0.5)",Within benchmark
+SKU0009,Frozen,-2.404,"(-1.3, -0.4)",above benchmark range
+SKU0011,Beverages,-1.172,"(-1.5, -0.5)",Within benchmark
+SKU0012,Beverages,-0.834,"(-1.5, -0.5)",Within benchmark
+SKU0013,Beverages,-1.156,"(-1.5, -0.5)",Within benchmark
+SKU0014,Frozen,-0.818,"(-1.3, -0.4)",Within benchmark
+SKU0015,Dairy,-0.318,"(-0.7, -0.2)",Within benchmark
+SKU0016,Condiments,-0.19,None,No benchmark
+SKU0017,Beverages,-3.159,"(-1.5, -0.5)",above benchmark range
+SKU0018,Condiments,-0.86,None,No benchmark
+SKU0020,Dairy,-1.821,"(-0.7, -0.2)",above benchmark range
+SKU0021,Frozen,-0.766,"(-1.3, -0.4)",Within benchmark
+SKU0022,Dairy,-1.443,"(-0.7, -0.2)",above benchmark range
+SKU0026,Frozen,-2.818,"(-1.3, -0.4)",above benchmark range
+SKU0028,Frozen,-0.801,"(-1.3, -0.4)",Within benchmark
+SKU0029,Frozen,-0.514,"(-1.3, -0.4)",Within benchmark
+SKU0030,Condiments,-1.836,None,No benchmark
+SKU0031,Dairy,-0.532,"(-0.7, -0.2)",Within benchmark
+SKU0032,Condiments,-1.68,None,No benchmark
+SKU0034,Dairy,-0.458,"(-0.7, -0.2)",Within benchmark
+SKU0035,Snacks,-3.531,"(-1.5, -0.5)",above benchmark range
+SKU0037,Frozen,-0.939,"(-1.3, -0.4)",Within benchmark
+SKU0038,Condiments,-2.013,None,No benchmark
+SKU0039,Frozen,-0.87,"(-1.3, -0.4)",Within benchmark
+SKU0040,Beverages,-0.75,"(-1.5, -0.5)",Within benchmark
+SKU0041,Snacks,-0.883,"(-1.5, -0.5)",Within benchmark
+SKU0042,Condiments,-1.537,None,No benchmark
+SKU0043,Dairy,-2.965,"(-0.7, -0.2)",above benchmark range
+SKU0044,Snacks,-1.18,"(-1.5, -0.5)",Within benchmark
+SKU0045,Condiments,-1.201,None,No benchmark
+SKU0047,Dairy,-0.719,"(-0.7, -0.2)",above benchmark range
+SKU0048,Frozen,-2.782,"(-1.3, -0.4)",above benchmark range
+SKU0049,Snacks,-0.931,"(-1.5, -0.5)",Within benchmark
+SKU0050,Snacks,-2.534,"(-1.5, -0.5)",above benchmark range
+SKU0051,Beverages,-1.067,"(-1.5, -0.5)",Within benchmark
+SKU0052,Frozen,-1.212,"(-1.3, -0.4)",Within benchmark
+SKU0053,Snacks,-0.395,"(-1.5, -0.5)",below benchmark range
+SKU0054,Snacks,-2.68,"(-1.5, -0.5)",above benchmark range
+SKU0055,Frozen,-0.738,"(-1.3, -0.4)",Within benchmark
+SKU0056,Frozen,-2.639,"(-1.3, -0.4)",above benchmark range
+SKU0058,Frozen,-2.391,"(-1.3, -0.4)",above benchmark range
+SKU0060,Frozen,-1.67,"(-1.3, -0.4)",above benchmark range
+SKU0061,Dairy,-1.414,"(-0.7, -0.2)",above benchmark range
+SKU0062,Condiments,-0.538,None,No benchmark
+SKU0063,Beverages,-0.554,"(-1.5, -0.5)",Within benchmark
+SKU0064,Snacks,-1.713,"(-1.5, -0.5)",above benchmark range
+SKU0065,Frozen,-0.514,"(-1.3, -0.4)",Within benchmark
+SKU0066,Beverages,-0.65,"(-1.5, -0.5)",Within benchmark
+SKU0067,Condiments,-0.378,None,No benchmark
+SKU0069,Condiments,-1.518,None,No benchmark
+SKU0070,Snacks,-1.644,"(-1.5, -0.5)",above benchmark range
+SKU0071,Frozen,-0.831,"(-1.3, -0.4)",Within benchmark
+SKU0072,Dairy,-2.402,"(-0.7, -0.2)",above benchmark range
+SKU0073,Dairy,-1.534,"(-0.7, -0.2)",above benchmark range
+SKU0074,Beverages,-2.149,"(-1.5, -0.5)",above benchmark range
+SKU0075,Condiments,-0.989,None,No benchmark
+SKU0076,Beverages,-2.109,"(-1.5, -0.5)",above benchmark range
+SKU0077,Condiments,-0.449,None,No benchmark
+SKU0078,Dairy,-1.34,"(-0.7, -0.2)",above benchmark range
+SKU0079,Snacks,-1.264,"(-1.5, -0.5)",Within benchmark
+SKU0080,Condiments,-0.936,None,No benchmark
+SKU0082,Beverages,-0.868,"(-1.5, -0.5)",Within benchmark
+SKU0083,Condiments,-3.444,None,No benchmark
+SKU0084,Condiments,-1.584,None,No benchmark
+SKU0085,Condiments,-2.112,None,No benchmark
+SKU0086,Dairy,-1.158,"(-0.7, -0.2)",above benchmark range
+SKU0087,Frozen,-0.807,"(-1.3, -0.4)",Within benchmark
+SKU0089,Frozen,-1.413,"(-1.3, -0.4)",above benchmark range
+SKU0090,Dairy,-1.943,"(-0.7, -0.2)",above benchmark range
+SKU0091,Snacks,-0.483,"(-1.5, -0.5)",below benchmark range
+SKU0093,Dairy,-2.08,"(-0.7, -0.2)",above benchmark range
+SKU0094,Beverages,-2.459,"(-1.5, -0.5)",above benchmark range
+SKU0095,Beverages,-1.843,"(-1.5, -0.5)",above benchmark range
+SKU0096,Dairy,-1.879,"(-0.7, -0.2)",above benchmark range
+SKU0097,Snacks,-1.055,"(-1.5, -0.5)",Within benchmark
+SKU0098,Snacks,-2.182,"(-1.5, -0.5)",above benchmark range
+SKU0099,Frozen,-0.187,"(-1.3, -0.4)",below benchmark range
+SKU0100,Beverages,-2.374,"(-1.5, -0.5)",above benchmark range
+SKU0101,Frozen,-2.01,"(-1.3, -0.4)",above benchmark range
+SKU0102,Dairy,-1.782,"(-0.7, -0.2)",above benchmark range
+SKU0103,Dairy,-1.758,"(-0.7, -0.2)",above benchmark range
+SKU0104,Dairy,-1.594,"(-0.7, -0.2)",above benchmark range
+SKU0105,Dairy,-1.121,"(-0.7, -0.2)",above benchmark range
+SKU0106,Condiments,-1.7,None,No benchmark
+SKU0107,Condiments,-2.083,None,No benchmark
+SKU0108,Beverages,-1.544,"(-1.5, -0.5)",above benchmark range
+SKU0109,Frozen,-0.993,"(-1.3, -0.4)",Within benchmark
+SKU0110,Condiments,-1.399,None,No benchmark
+SKU0111,Snacks,-0.954,"(-1.5, -0.5)",Within benchmark
+SKU0112,Frozen,-0.893,"(-1.3, -0.4)",Within benchmark
+SKU0113,Dairy,-2.867,"(-0.7, -0.2)",above benchmark range
+SKU0115,Dairy,-1.599,"(-0.7, -0.2)",above benchmark range
+SKU0116,Condiments,-1.233,None,No benchmark
+SKU0117,Snacks,-0.949,"(-1.5, -0.5)",Within benchmark
+SKU0119,Condiments,-4.82,None,No benchmark
+SKU0120,Dairy,-1.516,"(-0.7, -0.2)",above benchmark range
+SKU0121,Dairy,-1.568,"(-0.7, -0.2)",above benchmark range
+SKU0122,Snacks,-1.588,"(-1.5, -0.5)",above benchmark range
+SKU0124,Condiments,-0.681,None,No benchmark
+SKU0125,Beverages,-0.778,"(-1.5, -0.5)",Within benchmark
+SKU0127,Beverages,-0.932,"(-1.5, -0.5)",Within benchmark
+SKU0128,Beverages,-2.109,"(-1.5, -0.5)",above benchmark range
+SKU0129,Snacks,-2.256,"(-1.5, -0.5)",above benchmark range
+SKU0131,Condiments,-1.878,None,No benchmark
+SKU0132,Snacks,-1.644,"(-1.5, -0.5)",above benchmark range
+SKU0133,Beverages,-2.27,"(-1.5, -0.5)",above benchmark range
+SKU0134,Dairy,-0.945,"(-0.7, -0.2)",above benchmark range
+SKU0136,Frozen,-0.751,"(-1.3, -0.4)",Within benchmark
+SKU0137,Beverages,-1.794,"(-1.5, -0.5)",above benchmark range
+SKU0138,Snacks,-1.595,"(-1.5, -0.5)",above benchmark range
+SKU0139,Beverages,-2.378,"(-1.5, -0.5)",above benchmark range
+SKU0140,Dairy,-0.937,"(-0.7, -0.2)",above benchmark range
+SKU0141,Snacks,-0.435,"(-1.5, -0.5)",below benchmark range
+SKU0142,Condiments,-2.651,None,No benchmark
+SKU0144,Snacks,-2.979,"(-1.5, -0.5)",above benchmark range
+SKU0145,Dairy,-1.672,"(-0.7, -0.2)",above benchmark range
+SKU0146,Dairy,-3.194,"(-0.7, -0.2)",above benchmark range
+SKU0147,Beverages,-2.9,"(-1.5, -0.5)",above benchmark range
+SKU0148,Beverages,-1.374,"(-1.5, -0.5)",Within benchmark
+SKU0149,Snacks,-1.046,"(-1.5, -0.5)",Within benchmark
+SKU0150,Frozen,-1.609,"(-1.3, -0.4)",above benchmark range
+SKU0152,Snacks,-0.361,"(-1.5, -0.5)",below benchmark range
+SKU0153,Beverages,-1.462,"(-1.5, -0.5)",Within benchmark
+SKU0155,Beverages,-0.898,"(-1.5, -0.5)",Within benchmark
+SKU0158,Snacks,-1.76,"(-1.5, -0.5)",above benchmark range
+SKU0160,Beverages,-1.485,"(-1.5, -0.5)",Within benchmark
+SKU0161,Snacks,-2.781,"(-1.5, -0.5)",above benchmark range
+SKU0162,Dairy,-0.833,"(-0.7, -0.2)",above benchmark range
+SKU0163,Beverages,-2.155,"(-1.5, -0.5)",above benchmark range
+SKU0164,Frozen,-3.573,"(-1.3, -0.4)",above benchmark range
+SKU0165,Dairy,-3.334,"(-0.7, -0.2)",above benchmark range
+SKU0166,Dairy,-1.51,"(-0.7, -0.2)",above benchmark range
+SKU0167,Dairy,-1.956,"(-0.7, -0.2)",above benchmark range
+SKU0169,Frozen,-1.553,"(-1.3, -0.4)",above benchmark range
+SKU0170,Snacks,-0.401,"(-1.5, -0.5)",below benchmark range
+SKU0171,Frozen,-0.572,"(-1.3, -0.4)",Within benchmark
+SKU0173,Frozen,-0.167,"(-1.3, -0.4)",below benchmark range
+SKU0174,Dairy,-1.654,"(-0.7, -0.2)",above benchmark range
+SKU0175,Beverages,-3.308,"(-1.5, -0.5)",above benchmark range
+SKU0176,Condiments,-1.731,None,No benchmark
+SKU0177,Beverages,-0.899,"(-1.5, -0.5)",Within benchmark
+SKU0179,Frozen,-0.094,"(-1.3, -0.4)",below benchmark range
+SKU0181,Condiments,-1.535,None,No benchmark
+SKU0182,Snacks,-1.364,"(-1.5, -0.5)",Within benchmark
+SKU0183,Condiments,-2.063,None,No benchmark
+SKU0184,Snacks,-0.682,"(-1.5, -0.5)",Within benchmark
+SKU0185,Dairy,-0.742,"(-0.7, -0.2)",above benchmark range
+SKU0186,Condiments,-3.101,None,No benchmark
+SKU0187,Frozen,-2.035,"(-1.3, -0.4)",above benchmark range
+SKU0188,Condiments,-0.727,None,No benchmark
+SKU0189,Beverages,-1.125,"(-1.5, -0.5)",Within benchmark
+SKU0190,Beverages,-0.431,"(-1.5, -0.5)",below benchmark range
+SKU0191,Beverages,-1.532,"(-1.5, -0.5)",above benchmark range
+SKU0192,Beverages,-1.858,"(-1.5, -0.5)",above benchmark range
+SKU0193,Frozen,-0.206,"(-1.3, -0.4)",below benchmark range
+SKU0194,Dairy,-2.475,"(-0.7, -0.2)",above benchmark range
+SKU0195,Frozen,-1.408,"(-1.3, -0.4)",above benchmark range
+SKU0196,Dairy,-2.336,"(-0.7, -0.2)",above benchmark range
+SKU0197,Beverages,-0.652,"(-1.5, -0.5)",Within benchmark
+SKU0198,Snacks,-2.235,"(-1.5, -0.5)",above benchmark range
+SKU0199,Dairy,-1.659,"(-0.7, -0.2)",above benchmark range
+SKU0200,Condiments,-0.928,None,No benchmark
+SKU0202,Beverages,-2.047,"(-1.5, -0.5)",above benchmark range
+SKU0203,Dairy,-2.673,"(-0.7, -0.2)",above benchmark range
+SKU0204,Frozen,-1.107,"(-1.3, -0.4)",Within benchmark
+SKU0205,Frozen,-0.772,"(-1.3, -0.4)",Within benchmark
+SKU0207,Dairy,-0.928,"(-0.7, -0.2)",above benchmark range
+SKU0209,Snacks,-1.245,"(-1.5, -0.5)",Within benchmark
+SKU0210,Frozen,-3.839,"(-1.3, -0.4)",above benchmark range
+SKU0211,Snacks,-1.668,"(-1.5, -0.5)",above benchmark range
+SKU0214,Frozen,-2.3,"(-1.3, -0.4)",above benchmark range
+SKU0215,Dairy,-0.53,"(-0.7, -0.2)",Within benchmark
+SKU0216,Snacks,-1.168,"(-1.5, -0.5)",Within benchmark
+SKU0218,Condiments,-1.322,None,No benchmark
+SKU0219,Condiments,-0.758,None,No benchmark
+SKU0220,Frozen,-1.979,"(-1.3, -0.4)",above benchmark range
+SKU0221,Dairy,-1.345,"(-0.7, -0.2)",above benchmark range
+SKU0222,Condiments,-1.075,None,No benchmark
+SKU0223,Dairy,-3.166,"(-0.7, -0.2)",above benchmark range
+SKU0224,Snacks,-0.984,"(-1.5, -0.5)",Within benchmark
+SKU0226,Beverages,-0.915,"(-1.5, -0.5)",Within benchmark
+SKU0227,Condiments,-0.65,None,No benchmark
+SKU0228,Beverages,-2.631,"(-1.5, -0.5)",above benchmark range
+SKU0229,Condiments,-0.435,None,No benchmark
+SKU0230,Dairy,-1.352,"(-0.7, -0.2)",above benchmark range
+SKU0232,Beverages,-3.386,"(-1.5, -0.5)",above benchmark range
+SKU0233,Condiments,-0.591,None,No benchmark
+SKU0234,Snacks,-1.388,"(-1.5, -0.5)",Within benchmark
+SKU0235,Dairy,-0.463,"(-0.7, -0.2)",Within benchmark
+SKU0236,Beverages,-1.404,"(-1.5, -0.5)",Within benchmark
+SKU0237,Dairy,-3.513,"(-0.7, -0.2)",above benchmark range
+SKU0239,Frozen,-1.411,"(-1.3, -0.4)",above benchmark range
+SKU0240,Beverages,-1.849,"(-1.5, -0.5)",above benchmark range
+SKU0241,Snacks,-2.156,"(-1.5, -0.5)",above benchmark range
+SKU0243,Frozen,-1.378,"(-1.3, -0.4)",above benchmark range
+SKU0244,Beverages,-2.392,"(-1.5, -0.5)",above benchmark range
+SKU0245,Beverages,-1.764,"(-1.5, -0.5)",above benchmark range
+SKU0246,Frozen,-1.557,"(-1.3, -0.4)",above benchmark range
+SKU0247,Beverages,-2.024,"(-1.5, -0.5)",above benchmark range
+SKU0248,Beverages,-2.953,"(-1.5, -0.5)",above benchmark range
+SKU0249,Beverages,-0.698,"(-1.5, -0.5)",Within benchmark
